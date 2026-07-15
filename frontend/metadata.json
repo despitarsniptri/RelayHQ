@@ -1,0 +1,6 @@
+{
+  "name": "RelayHQ",
+  "description": "All-in-one PR Operations Platform for Campaigns, Workflows, Task Management, Media Relations, approval pipelines, and AI Assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
